@@ -1,0 +1,57 @@
+body {
+    background-color: bisque;
+
+}
+
+/*  Headings */
+.head {
+    color: darkblue;
+}
+
+/* Second Heading*/
+#bglime {
+    background-color: yellow;
+}
+
+/* Word HEAD*/
+#bglime span {
+    color: brown;
+}
+
+/* Paragraphs*/
+p {
+    color: white;
+    font-size: 30px;
+}
+
+/* Second Paragraph*/
+#para {
+    color: green;
+}
+
+/* Paragraph Word*/
+p span {
+    color: black;
+    font-size: 50px;
+}
+
+/* Links*/
+
+a {
+    background-color: plum;
+    color: aqua;
+}
+
+/* Third li*/
+li:nth-child(3) {
+
+    color: red;
+
+}
+
+/* Fourth li*/
+li:nth-child(4) {
+
+    color: orange;
+
+}
